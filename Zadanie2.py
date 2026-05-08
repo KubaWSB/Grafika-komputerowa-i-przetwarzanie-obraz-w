@@ -38,7 +38,6 @@ plt.title("Histogram grayscale")
 plt.xlabel("Wartość piksela")
 plt.ylabel("Liczba pikseli")
 
-# Histogram RGB
 plt.subplot(1, 2, 2)
 colors = ["red", "green", "blue"]
 for i, col in enumerate(colors):
